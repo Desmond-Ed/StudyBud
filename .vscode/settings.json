@@ -1,0 +1,6 @@
+{
+    "python.analysis.autoImportCompletions": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.terminalRoot": "/mnt/",
+    "codeiumEnterprise.portalUrl": " https://codeium.customer.com"
+}
